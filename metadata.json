@@ -1,0 +1,6 @@
+{
+  "name": "บริษัท ไก่นำโชค จำกัด",
+  "description": "ระบบบัญชีรายรับ-รายจ่าย สถิติ และรายงาน ฟาร์มไก่ บริษัท ไก่นำโชค จำกัด เชื่อมต่อ Firebase และระบบเข้าสู่ระบบด้วย Google",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,26 @@
+{
+  "entities": {
+    "Transaction": {
+      "collection": "transactions",
+      "fields": {
+        "id": { "type": "string", "required": true },
+        "type": { "type": "string", "enum": ["income", "expense"], "required": true },
+        "amount": { "type": "number", "required": true },
+        "date": { "type": "string", "required": true },
+        "category": { "type": "string", "required": true },
+        "note": { "type": "string", "required": false },
+        "createdAt": { "type": "string", "required": true },
+        "userId": { "type": "string", "required": true },
+        "userEmail": { "type": "string", "required": false },
+        "userName": { "type": "string", "required": false }
+      }
+    },
+    "Setting": {
+      "collection": "settings",
+      "fields": {
+        "monthlySavingsGoal": { "type": "number", "required": false },
+        "farmName": { "type": "string", "required": false }
+      }
+    }
+  }
+}
